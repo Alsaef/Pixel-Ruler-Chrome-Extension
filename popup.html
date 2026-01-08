@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 280px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f2f5; padding: 15px; }
+    .header { background: #1a73e8; color: white; padding: 12px; text-align: center; font-weight: bold; border-radius: 5px 5px 0 0; margin: -15px -15px 15px -15px; }
+    .btn {
+      background: #1a73e8; /* Google Blue */
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 16px;
+      transition: background-color 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+    .btn:hover {
+      background: #155bb5;
+    }
+    .status-message {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 13px;
+      color: #555;
+    }
+    .status-message.active {
+      color: #0d8a0d;
+      font-weight: bold;
+    }
+    .status-message.inactive {
+      color: #d32f2f;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Pixel Ruler Pro</div>
+  <button id="toggleRuler" class="btn">Start Measuring</button>
+  <p id="status" class="status-message">Click to activate the ruler.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

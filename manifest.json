@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Pixel Ruler Pro",
+  "version": "1.0",
+  "description": "Figma-like pixel measurement tool for web pages.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content.js", "styles.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
